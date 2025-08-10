@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+<style>
+  body {
+    background-color: #fffafc;
+    font-family: 'Courier New', monospace;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    padding: 20px;
+  }
+  #letter {
+    font-size: 1.2em;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    max-width: 600px;
+  }
+</style>
+</head>
+<body>
+
+<audio id="bg-music" autoplay loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+</audio>
+
+<div id="letter"></div>
+
+<script>
+  const text = `Hii baby 🩷
+
+Thirumba indha same cozy little corner la, paduthutu unakku letter eluthurey… honestly, 2025 list la idhu irukkum nu na nenaikala. But here I am again 😌
+
+Ahh… edho oru long journey poitu, final destination ku reach aanadha maadhiri irukku....this cozy space 🥴 the one place that sees every part of me without any judgement. Apdiye… unna maadhiriye.
+
+I knew Bangalore vara munadiye, previous night yosichutu iruthey.. I can’t just be friends with you nu.... And pathya I was right. No matter how many years passed ... a part of me will always be in love with you.... apd iruka kudathu illadha nanum nenachey but thirumba meet panna poreynu therijadhum I realised... idhu ipdtha...
+
+But ippo… it’s not just a part.....
+
+Haaiiii… evlo comforting-aa irukku theriyuma? Thnqqq muuu, for bringing back this part of me again .... I love you sooo much… Ahhhaiioo baby, can you feel this intimacy between us even with all this distance? I can feel everything… every bit of you 😌 your voice, your smile, your touch, your smell... Ellam mey kitta irukka maadhiri irukku.
+
+So… ne chinna dha  upset aana kuda bad aa feel panrey 😒 Like… naan irukanum laa... unna comfort panna nu thonudhu... That’s when I hate this distance 😩
+
+See… ino naraiya drama varum baby, but we can handle it okay aa? Ipdi kutty kutty episode kalam ne ivlo eduthuka koodadhu. Apram… yaru akka va comfort panrathu? Solu… adhukku energy venumla .... Konjam time kudu, avugalum understand pannuvaga.
+
+Panatium paravala… unakku theriyum idhu tha correct decision nu. So pathukalam. We can manage. But plz ipdi down aagatha. I know ne avugalta la chill la pathukalam nu irupa ... but actual la ne enna yosikranu...ne avugaluku solra adheytha naanum solrey okay aa. Inga naan irukey una pathuka seriyaa? Prepared-aa irukanum baby okay vaa? Idhellam summa… baby ....
+
+Naan irukeyy … apdiye full energy kuduthu kuduthu vachukren. Ne poi adhey force la anga pesitu varanum Okayy aa?? Vanga... namma perfume pakka polam… kissie pudiga muahhhh 😚`;
+
+  const words = text.split(" ");
+  let i = 0;
+  const letterDiv = document.getElementById("letter");
+
+  function typeWord() {
+    if (i < words.length) {
+      letterDiv.innerHTML += words[i] + " ";
+      i++;
+      setTimeout(typeWord, 200); // speed of word display
+    }
+  }
+
+  // Mobile autoplay handling
+  document.body.addEventListener("click", function () {
+    document.getElementById("bg-music").play();
+  });
+
+  typeWord();
+</script>
+
+</body>
+</html>
